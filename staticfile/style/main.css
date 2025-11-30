@@ -1,0 +1,25 @@
+/* body{
+    background-color:black;
+    color: white;
+   
+    
+} */
+
+
+
+#profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-left: auto;
+    margin-right: auto;
+}
+#profile-wrap{
+    text-align: center;
+}
+#b{
+    color: black;
+}
+.container{
+    height: 1200px;
+}
